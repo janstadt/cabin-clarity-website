@@ -287,6 +287,31 @@ h3 {
   justify-content: center;
 }
 
+/* ---------- store badges ---------- */
+.store-badges {
+  gap: 18px;
+}
+.store-badge {
+  display: inline-flex;
+  align-items: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.store-badge img {
+  width: 164px;
+  height: auto;
+  display: block;
+}
+.store-badge:hover {
+  transform: translateY(-2px);
+}
+@media (max-width: 480px) {
+  .store-badge img {
+    width: 138px;
+  }
+}
+
 /* ---------- glass card base ---------- */
 .glass {
   background: var(--glass);
