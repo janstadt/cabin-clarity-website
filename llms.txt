@@ -20,6 +20,9 @@ independent product not endorsed by any agency.
   with license and attribution terms
 - [Privacy policy](https://www.cabinclarity.app/privacy.html): what data the app
   collects and how it's handled
+- [Terms of service](https://www.cabinclarity.app/terms.html): a lake research
+  and planning aid — not a survey, inspection, appraisal, or environmental site
+  assessment; Shoreline Score is an editorial rating
 
 ## Contact
 

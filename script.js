@@ -31,6 +31,7 @@ document.documentElement.classList.remove("no-js");
     `<a href="${T}#screens">Screenshots</a>` +
     '<a href="data-sources.html">Data sources</a>' +
     '<a href="privacy.html">Privacy policy</a>' +
+    '<a href="terms.html">Terms</a>' +
     '<a href="mailto:hello@cabinclarity.app">Contact</a>' +
     "</nav>" +
     `<small>© ${new Date().getFullYear()} CabinClarity · ${FOOTER_CREDIT}</small>` +
